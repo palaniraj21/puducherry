@@ -1,0 +1,766 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    /* font-family: Arial, Helvetica, sans-serif; */
+}
+
+@font-face {
+    font-family: top2;
+    src: url(image/Fraunces-VariableFont_SOFT\,WONK\,opsz\,wght.ttf);
+}
+
+@font-face {
+    font-family: top3;
+    src: url(image3/Allura-Regular.ttf);
+}
+
+.first1{
+    display: flex;
+    align-items: center;
+}
+
+.first3 h1{
+    font-family: top2;
+    font-size: 30px;
+    color: #021526;
+}
+
+.first3 p{
+    font-family: top2;
+    font-size: 15px;
+    color: #021526;
+}
+
+.first1 img{
+    height: 40px;
+    padding-right: 20px;
+}
+
+.first2{
+    font-family: para2;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    /* justify-content: space-evenly; */
+}
+.first2 a{
+    padding-left: 20px;
+    padding-right: 20px;
+    letter-spacing: 3px;
+    text-decoration: none;
+     color: #021526;
+}
+
+.first2 a:hover{
+    background-color: #F7B51B;
+    border-radius: 40px;
+    height: 40px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header{
+    margin-left: 115px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 150px 10px 40px;
+    background-color: rgb(255,255,255,0.5 );
+    backdrop-filter: blur(8px);
+    color: #021526;
+    z-index: 3;
+    position: fixed;
+    top: 20px;
+    width: 85%;
+    height: 70px;
+    border-radius: 40px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 2nd page */
+.second {
+    background-image: url("image3/Sunset Gopuram by the Riverside.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 750px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0px 0px 0px 119px;
+    position: relative;
+    isolation: isolate;
+}
+
+/* Bottom transition */
+.second::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 180px;
+    background: linear-gradient(
+        to bottom,
+        transparent 0%,
+        rgba(200, 229, 249, 0.5) 55%,
+        #c8e5f9 100%
+    );
+    pointer-events: none;
+    z-index: 1;
+}
+
+
+
+
+.hero-content{
+    max-width: 650px;
+    margin-top: -60px;
+}
+
+.hero-content span{
+    display: inline-block;
+    color: #F5B31B;
+    font-size: 45px;
+    font-family: top3;
+    transform: rotate(-4deg);
+}
+
+.hero-content h1{
+    color: #fff;
+    font-size: 85px;
+    font-family: top2;
+}
+
+
+.hero-content h2{
+    color: #fff;
+    font-size: 30px;
+    font-family: top2;
+}
+
+.hero-content h2 b{
+    color: #F5B31B;
+}
+
+.hero-content p{
+    color: #F5EFE4;
+    font-family: para2;
+    font-size: 17px;
+    line-height: 28px;
+    margin: 20px 0 30px;
+    max-width: 450px;
+}
+
+.hero-content a{
+    display: inline-block;
+    background: #F5B31B;
+    color: #021526;
+    padding: 15px 28px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-family: para2;
+    transition: 0.3s;
+}
+
+.hero-content a:hover{
+    background: #fff;
+    transform: translateY(-4px);
+}
+
+
+
+
+/* 3rd page */
+.third {
+    background-image: url("image3/Karaikal Temple Coastal Watercolorscape.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 100%;
+    
+    position: relative;
+    isolation: isolate;
+}
+
+/* Top transition */
+.third::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 180px;
+    background: linear-gradient(
+        to bottom,
+        #c8e5f9 0%,
+        rgba(200, 229, 249, 0.5) 30%,
+        transparent 100%
+    );
+    pointer-events: none;
+    z-index: 1;
+}
+
+
+
+.karaikal-history{
+    width: 55%;
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: 2%;
+    padding-top: 200px;
+}
+
+/* HEADING */
+
+.kh-heading{
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.kh-heading img{
+    height: 125px;
+    position: absolute;
+    left: 936px;
+    bottom: 530px;
+}
+
+
+
+.kh-heading h1{
+    color: #092B56;
+    font-size: 48px;
+    font-family: top2;
+    margin: 8px 0;
+}
+
+.kh-heading h1 b{
+    color: #F5B31B;
+}
+
+.kh-heading p{
+    color: #092B56;
+    font-size: 16px;
+    font-family: para2;
+}
+
+/* HISTORY CARDS */
+
+.kh-card{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 17px 20px;
+    margin-left: 76px;
+    margin-bottom: 13px;
+    width: 530px;
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid #F5B31B;
+    border-radius: 20px;
+
+    box-shadow: 0 5px 18px rgba(0,0,0,0.15);
+}
+
+.kh-card:hover{
+    transform: translateX(-8px);
+    background: #F5B31B;
+}
+
+.kh-icon img{
+    width: 50px;
+    height: 50px;
+    background: #092B56;
+    border: 2px solid  #F5B31B;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+
+
+.kh-card h2{
+    color: #092B56;
+    font-size: 21px;
+    font-family: top2;
+    margin-bottom: 5px;
+}
+
+.kh-card p{
+    color: #092B56;
+    font-size: 14px;
+    font-family: para2;
+    line-height: 1.5;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.famous-hero{
+background-color: #062b55;
+
+   padding: 200px 80px 70px 80px;
+    text-align: center;
+}
+
+.famous-heading span{
+    color: #D99B00;
+    font-family: para2;
+    letter-spacing: 5px;
+    font-size: 14px;
+}
+
+.famous-heading h1{
+    color: #ffffff;
+    font-family: top2;
+    font-size: 65px;
+    margin: 20px 0;
+}
+
+.famous-heading h1 b{
+    color: #E5A600;
+}
+
+.famous-heading p{
+    color: #ffffff;
+    font-family: para2;
+    font-size: 17px;
+    line-height: 29px;
+    max-width: 650px;
+    margin: auto;
+}
+
+
+/* FAMOUS SECTION */
+
+.famous-section{
+background-color: #062b55;
+
+    padding: 30px 7% 100px;
+}
+
+.famous-grid{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+
+/* CARD */
+
+.famous-card{
+    width: calc(33.333% - 20px);
+    background: #FFFFFF;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid #D8E6F2;
+    box-shadow: 0 10px 30px #062B5512;
+    transition: 0.4s;
+}
+
+.famous-card:hover{
+    transform: translateY(-10px);
+    border-color: #F5B31B;
+    box-shadow: 0 15px 35px #062B5525;
+}
+
+
+/* IMAGE */
+
+.famous-img{
+    height: 350px;
+    position: relative;
+    overflow: hidden;
+}
+
+.famous-img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.famous-card:hover .famous-img img{
+    transform: scale(1.08);
+}
+
+.famous-img span{
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #062B55;
+    color: #F5B31B;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-family: para2;
+}
+
+
+/* CONTENT */
+
+.famous-info{
+    padding: 28px;
+}
+
+.famous-info > span{
+    color: #D99B00;
+    font-family: para2;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.famous-info h2{
+    color: #062B55;
+    font-family: top2;
+    font-size: 25px;
+    margin: 15px 0;
+}
+
+.famous-info p{
+    color: #53677C;
+    font-family: para2;
+    font-size: 15px;
+    line-height: 26px;
+    min-height: 105px;
+}
+
+.famous-info a{
+    display: inline-block;
+    color: #062B55;
+    font-family: para2;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 1px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.famous-info a:hover{
+    color: #D99B00;
+    letter-spacing: 2px;
+}
+
+
+/* BOTTOM BANNER */
+
+.famous-banner{
+    text-align: center;
+    background: #062B55;
+    padding: 90px 20px;
+}
+
+.famous-banner span{
+    color: #F5B31B;
+    font-family: para2;
+    letter-spacing: 4px;
+    font-size: 13px;
+}
+
+.famous-banner h2{
+    color: #F5EFE4;
+    font-family: top2;
+    font-size: 42px;
+    margin: 20px 0;
+}
+
+.famous-banner h2 b{
+    color: #F5B31B;
+}
+
+.famous-banner p{
+    color: #B9DDF2;
+    font-family: para2;
+    margin-bottom: 30px;
+    line-height: 27px;
+}
+
+.famous-banner a{
+    display: inline-block;
+    color: #062B55;
+    background: #F5B31B;
+    padding: 15px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-family: para2;
+    transition: 0.3s;
+}
+
+.famous-banner a:hover{
+    background: #FFFFFF;
+    transform: translateY(-4px);
+}
+
+
+
+
+.third {
+    background-image: url("image3/Karaikal Temple Coastal Watercolorscape.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 750px;
+    position: relative;
+}
+
+/* Bottom Fade Out */
+.third::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 160px;
+
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        #c8e5f9
+    );
+
+    pointer-events: none;
+}
+
+.famous-hero {
+    position: relative;
+}
+
+/* Top Fade In */
+.famous-hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 160px;
+
+    background: linear-gradient(
+        to bottom,
+        #c8e5f9,
+        transparent
+    );
+
+    pointer-events: none;
+}
+
+
+
+.famous-heading {
+    position: relative;
+    z-index: 2;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* REGIONS SECTION */
+
+.regions-section{
+    padding: 100px 7%;
+    background: #0A2033;
+    /* background-color: #062b55; */
+
+}
+
+.section-heading{
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-heading span{
+    color: #F5B31B;
+    font-family: para2;
+    font-size: 14px;
+    letter-spacing: 4px;
+}
+
+.section-heading h2{
+    color: #F5EFE4;
+    font-family: top2;
+    font-size: 45px;
+    margin: 18px 0;
+}
+
+.section-heading h2 b{
+    color: #F5B31B;
+}
+
+.section-heading p{
+    color: #B9C4D0;
+    font-family: para2;
+    font-size: 17px;
+    line-height: 28px;
+}
+
+
+/* REGION CARDS */
+
+.region-grid{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 22px;
+}
+
+.region-card{
+    display: block;
+    background: #0C2B43;
+    border: 1px solid #36536A;
+    border-radius: 9px;
+    overflow: hidden;
+    text-decoration: none;
+    transition: 0.4s ease;
+}
+
+.region-card:hover{
+    transform: translateY(-12px);
+    border-color: #F5B31B;
+    box-shadow: 0 15px 30px #00000050;
+}
+
+.card-image{
+    position: relative;
+    overflow: hidden;
+    height: 230px;
+}
+
+.card-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.6s ease;
+}
+
+.region-card:hover .card-image img{
+    transform: scale(1.08);
+}
+
+.region-number{
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    color: #021526;
+    background: #F5B31B;
+    font-family: top2;
+    font-size: 15px;
+    padding: 8px 13px;
+    border-radius: 3px;
+}
+
+.card-content{
+    padding: 25px 20px;
+}
+
+.card-content > span{
+    color: #F5B31B;
+    font-family: para2;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.card-content h2{
+    color: #F5EFE4;
+    font-family: top2;
+    font-size: 26px;
+    margin: 13px 0;
+}
+
+.card-content p{
+    color: #B9C4D0;
+    font-family: para2;
+    font-size: 14px;
+    line-height: 24px;
+    min-height: 72px;
+}
+
+.explore-link{
+    color: #F5B31B;
+    font-family: para2;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.explore-link b{
+    font-size: 20px;
+}
+
+
+
+
+
+html{
+    scroll-behavior: smooth;
+}
+
+
